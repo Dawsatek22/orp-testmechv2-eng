@@ -15,3 +15,26 @@ Parts and materials:
 1x DC Jack Female 5.5mm Terminal Block
 1x DC Jack Male 5.5mm  Terminal Block
 (optional if you want to go wireless) 1x 2.1 x 5.5mm male DC Power Plug to 9V cable clip adapter
+
+3D printed parts:
+1x dt22-68-batteryHolder6V-12-2X_18650.stl
+8x dt22-202-mg996r_bottom.stl
+2x nikodembartnik-216-plate.stl
+1x JanSpiesZA-56-ORP_Arduino_UNO_holder-Body.stl
+(optional if you want to go wireless) 1x Tenda-59-9V.3mf
+4xorp_extender60mm(mg996r_v).stl
+8x orp_extender60mm(mg996r_v)_angular.stl
+4x nikodembartnik-98-distance_HS_55mm.stl
+
+Bolts and nuts:
+8x m3x18mm
+
+26x m3 nuts
+16x m3x16mm screws
+4x m2.5x6 screws
+8x m3x6mm screws
+10x m3x12mm screws
+4x m3x10mm screws
+
+16x m4 nuts
+16x m4x14mm screws
