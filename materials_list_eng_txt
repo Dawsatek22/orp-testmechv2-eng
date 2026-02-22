@@ -1,0 +1,17 @@
+
+Tools:
+1x m2 flat screwdriver for dc termnial block
+1x allen wrench for m3 screws
+1x allen wrench for m4 screws
+Parts and materials:
+1x usb cable compatible with the mcu of use 
+24x 20mm m/f dupont wires
+8x MG996R servo(servos need to be calibrated to 90 degrees angle before using).
+1x AZDelivery D1 R32 ESP32 CH340G Development Board (or a esp32 board with similar form factor).
+1x Adafruit 16-Channel 12-bit PWM/Servo Shield - I2C interface with pin headers soldered.
+4x aa batteries.
+1x 4x aa batteries holder(in this tutorial there are 2 dupont wires soldered for easier connection).
+(optional if you want to go wireless) 1x 9v batteries
+1x DC Jack Female 5.5mm Terminal Block
+1x DC Jack Male 5.5mm  Terminal Block
+(optional if you want to go wireless) 1x 2.1 x 5.5mm male DC Power Plug to 9V cable clip adapter
